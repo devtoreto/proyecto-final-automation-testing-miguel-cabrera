@@ -1,37 +1,36 @@
-__pycache__/
-*.py[cod]
-.venv/
-.pytest_cache/
-reports/*.html
-reports/screenshots/*.png
-reports/logs/*.log
-.DS_Store
-
-reports/
-
-# Entorno virtual
-.venv/
-venv/
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.coverage
+htmlcov/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Herramientas de desarrollo
+.vscode/
+.idea/
+.DS_Store
 
 # Credenciales
 .env
 .env.*
 !.env.example
+*.pem
+*.key
 
 # Resultados temporales
 /reports/
 /logs/
 /screenshots/
 
-# Evidencias finales de entrega
-!/evidencias/
-!/evidencias/**
-# Evidencias de entrega final
-!/evidencias/
-!/evidencias/**
+# Herramienta auxiliar local
 /preparar_entrega.sh
+
+# Evidencias finales
+!/evidencias/
+!/evidencias/**

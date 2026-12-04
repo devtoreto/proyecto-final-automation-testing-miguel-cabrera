@@ -1,1 +1,6 @@
-{"title": "Automation QA", "body": "Validacion de creacion de recursos mediante API", "userId": 1}
+
+{
+    "title": "Automation QA",
+    "body": "Validacion de recursos mediante pruebas automatizadas de API",
+    "userId": 1
+}

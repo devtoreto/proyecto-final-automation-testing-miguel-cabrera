@@ -1,0 +1,613 @@
+2026-12-04 00:17:44,933 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:17:45,252 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:17:46,178 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:17:46,261 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:17:46,349 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:17:47,216 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:17:47,379 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:17:47,525 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:17:47,526 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 00:18:04,486 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:18:06,635 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:18:11,765 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:18:13,901 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:18:13,970 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:18:19,040 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:18:23,275 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:18:25,443 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:18:27,443 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 00:46:23,927 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:46:24,057 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:46:24,892 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:46:24,966 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:46:25,047 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:46:25,885 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:46:26,609 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:46:26,715 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:46:26,715 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 00:55:40,062 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:55:40,181 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:55:41,072 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:55:41,167 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:55:41,255 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:55:42,149 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:55:42,339 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:55:42,462 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:55:42,462 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 01:06:51,560 INFO tests.test_api_example: GET: recurso obtenido correctamente
+2026-12-04 01:06:51,702 INFO tests.test_api_example: GET: 100 recursos obtenidos
+2026-12-04 01:06:51,962 INFO tests.test_api_example: POST: recurso creado correctamente
+2026-12-04 01:06:52,473 INFO tests.test_api_example: PUT: recurso actualizado correctamente
+2026-12-04 01:06:52,730 INFO tests.test_api_example: PATCH: recurso modificado correctamente
+2026-12-04 01:06:52,992 INFO tests.test_api_example: DELETE: eliminacion simulada correctamente
+2026-12-04 01:06:53,119 INFO tests.test_api_example: GET negativo: HTTP 404 validado
+2026-12-04 01:09:42,295 INFO tests.test_api_example: GET: recurso obtenido correctamente
+2026-12-04 01:09:42,457 INFO tests.test_api_example: GET: 100 recursos obtenidos
+2026-12-04 01:09:42,731 INFO tests.test_api_example: POST: recurso creado correctamente
+2026-12-04 01:09:43,268 INFO tests.test_api_example: PUT: recurso actualizado correctamente
+2026-12-04 01:09:43,521 INFO tests.test_api_example: PATCH: recurso modificado correctamente
+2026-12-04 01:09:43,778 INFO tests.test_api_example: DELETE: eliminacion simulada correctamente
+2026-12-04 01:09:43,910 INFO tests.test_api_example: GET negativo: HTTP 404 validado
+2026-12-04 01:09:45,216 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:09:45,273 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:09:45,392 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_01_carrito.png
+2026-12-04 01:09:45,621 INFO pages.checkout: Datos del comprador ingresados
+2026-12-04 01:09:45,700 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_02_datos.png
+2026-12-04 01:10:01,100 ERROR root: Fallo en tests/test_checkout.py::test_checkout_completo (call): driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="ccea7a3bb99afabb93aca09b0f86cf10")>
+
+    @pytest.mark.e2e
+    def test_checkout_completo(driver):
+        """Verifica el flujo completo de una compra."""
+    
+        datos = cargar_datos_checkout()
+    
+        LoginPage(driver).login_standard()
+    
+        inventory = InventoryPage(driver)
+    
+        product_name = inventory.add_first_product()
+    
+        assert inventory.cart_count() == 1
+    
+        inventory.open_cart()
+    
+        cart = CartPage(driver)
+    
+        assert product_name in cart.product_names()
+    
+        screenshot_ok(driver, "checkout_01_carrito")
+    
+        cart.checkout()
+    
+        checkout = CheckoutPage(driver)
+    
+        assert checkout.title() == "Checkout: Your Information"
+    
+        checkout.fill_information(
+            datos["first_name"],
+            datos["last_name"],
+            datos["postal_code"],
+        )
+    
+        screenshot_ok(driver, "checkout_02_datos")
+    
+>       checkout.continue_checkout()
+
+tests/test_checkout.py:71: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages/checkout.py:57: in continue_checkout
+    self.wait_url("/checkout-step-two.html")
+pages/base_page.py:48: in wait_url
+    self.wait.until(EC.url_contains(fragment))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="ccea7a3bb99afabb93aca09b0f86cf10")>, method = <function url_contains.<locals>._predicate at 0x7d3b0990c860>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py:121: TimeoutException
+2026-12-04 01:10:01,191 INFO root: Captura guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/FAIL/t_e_s_t_s___t_e_s_t___c_h_e_c_k_o_u_t___p_y_____t_e_s_t___c_h_e_c_k_o_u_t___c_o_m_p_l_e_t_o_call_20261204T041001_100659Z.png
+2026-12-04 01:10:02,030 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:10:02,684 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:10:18,083 ERROR root: Fallo en tests/test_checkout.py::test_checkout_datos_incompletos (call): driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="7f59e8296395718c64fce31ba6ba3383")>
+
+    @pytest.mark.negative
+    def test_checkout_datos_incompletos(driver):
+        """Verifica el rechazo de datos obligatorios vacios."""
+    
+        LoginPage(driver).login_standard()
+    
+        inventory = InventoryPage(driver)
+    
+        inventory.add_first_product()
+>       inventory.open_cart()
+
+tests/test_checkout.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages/inventory.py:75: in open_cart
+    self.wait_url("/cart.html")
+pages/base_page.py:48: in wait_url
+    self.wait.until(EC.url_contains(fragment))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="7f59e8296395718c64fce31ba6ba3383")>, method = <function url_contains.<locals>._predicate at 0x7d3b0990c9a0>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py:121: TimeoutException
+2026-12-04 01:10:18,212 INFO root: Captura guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/FAIL/t_e_s_t_s___t_e_s_t___c_h_e_c_k_o_u_t___p_y_____t_e_s_t___c_h_e_c_k_o_u_t___d_a_t_o_s___i_n_c_o_m_p_l_e_t_o_s_call_20261204T041018_083167Z.png
+2026-12-04 01:10:19,347 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/login_negativo_locked_out_user_locked_out.png
+2026-12-04 01:10:19,347 INFO tests.test_login_negative: Mensaje de error validado: Epic sadface: Sorry, this user has been locked out.
+2026-12-04 01:10:20,297 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/login_negativo_standard_user_do_not_match.png
+2026-12-04 01:10:20,297 INFO tests.test_login_negative: Mensaje de error validado: Epic sadface: Username and password do not match any user in this service
+2026-12-04 01:10:21,295 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/login_negativo_vacio_Username_is_required.png
+2026-12-04 01:10:21,296 INFO tests.test_login_negative: Mensaje de error validado: Epic sadface: Username is required
+2026-12-04 01:10:22,245 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:10:22,352 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 01:10:22,352 INFO tests.test_saucedemo: Inicio de sesion validado correctamente
+2026-12-04 01:10:23,197 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:10:23,333 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 01:10:23,400 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 01:10:24,279 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:10:24,334 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:10:24,433 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 01:10:24,536 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 01:10:24,536 INFO tests.test_saucedemo: Producto verificado en carrito: Sauce Labs Backpack
+2026-12-04 01:10:25,410 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:10:25,485 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:10:25,587 INFO pages.cart: Producto eliminado del carrito
+2026-12-04 01:10:25,658 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_carrito_vacio.png
+2026-12-04 01:10:25,658 INFO tests.test_saucedemo: Producto eliminado correctamente
+2026-12-04 01:12:17,680 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:12:17,767 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:12:17,767 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:12:17,836 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:12:18,895 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:12:34,256 ERROR pages.base_page: URL esperada: /cart.html | URL actual: https://www.saucedemo.com/inventory.html
+2026-12-04 01:12:34,278 ERROR root: Fallo en tests/test_checkout.py::test_checkout_completo (call): self = <pages.inventory.InventoryPage object at 0x7631506290d0>, fragment = '/cart.html'
+
+    def wait_url(self, fragment):
+        try:
+>           self.wait.until(
+                EC.url_contains(fragment)
+            )
+
+pages/base_page.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="c44928c42bedd18866caf6554ac67c9b")>, method = <function url_contains.<locals>._predicate at 0x7631504dd3a0>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py:121: TimeoutException
+
+The above exception was the direct cause of the following exception:
+
+driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="c44928c42bedd18866caf6554ac67c9b")>
+
+    @pytest.mark.e2e
+    def test_checkout_completo(driver):
+        """Verifica el flujo completo de una compra."""
+    
+        datos = cargar_datos_checkout()
+    
+        LoginPage(driver).login_standard()
+    
+        inventory = InventoryPage(driver)
+    
+        product_name = inventory.add_first_product()
+    
+        assert inventory.cart_count() == 1
+    
+>       inventory.open_cart()
+
+tests/test_checkout.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages/inventory.py:75: in open_cart
+    self.wait_url("/cart.html")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <pages.inventory.InventoryPage object at 0x7631506290d0>, fragment = '/cart.html'
+
+    def wait_url(self, fragment):
+        try:
+            self.wait.until(
+                EC.url_contains(fragment)
+            )
+    
+            self.wait_document_ready()
+    
+            logger.info(
+                "Navegacion correcta: %s",
+                self.driver.current_url,
+            )
+    
+        except TimeoutException as error:
+            message = (
+                f"URL esperada: {fragment} | "
+                f"URL actual: {self.driver.current_url}"
+            )
+    
+            logger.error(message)
+    
+>           raise TimeoutException(message) from error
+E           selenium.common.exceptions.TimeoutException: Message: URL esperada: /cart.html | URL actual: https://www.saucedemo.com/inventory.html
+
+pages/base_page.py:98: TimeoutException
+2026-12-04 01:12:34,419 INFO root: Captura guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/FAIL/t_e_s_t_s___t_e_s_t___c_h_e_c_k_o_u_t___p_y_____t_e_s_t___c_h_e_c_k_o_u_t___c_o_m_p_l_e_t_o_call_20261204T041234_278553Z.png
+2026-12-04 01:12:36,442 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:12:36,518 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:12:36,518 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:12:36,575 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:12:37,608 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:12:53,006 ERROR pages.base_page: URL esperada: /cart.html | URL actual: https://www.saucedemo.com/inventory.html
+2026-12-04 01:12:53,014 ERROR root: Fallo en tests/test_checkout.py::test_checkout_datos_incompletos (call): self = <pages.inventory.InventoryPage object at 0x7631504eb050>, fragment = '/cart.html'
+
+    def wait_url(self, fragment):
+        try:
+>           self.wait.until(
+                EC.url_contains(fragment)
+            )
+
+pages/base_page.py:79: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <selenium.webdriver.support.wait.WebDriverWait (session="a8c72d0b8940714ee53da0bd42857372")>, method = <function url_contains.<locals>._predicate at 0x7631504df1a0>, message = ''
+
+    def until(self, method: Callable[[D], Literal[False] | T], message: str = "") -> T:
+        """Wait until the method returns a value that is not False.
+    
+        Calls the method provided with the driver as an argument until the
+        return value does not evaluate to ``False``.
+    
+        Args:
+            method: A callable object that takes a WebDriver instance as an
+                argument.
+            message: Optional message for TimeoutException.
+    
+        Returns:
+            The result of the last call to `method`.
+    
+        Raises:
+            TimeoutException: If 'method' does not return a truthy value within
+                the WebDriverWait object's timeout.
+    
+        Example:
+            >>> from selenium.webdriver.common.by import By
+            >>> from selenium.webdriver.support.wait import WebDriverWait
+            >>> from selenium.webdriver.support import expected_conditions as EC
+            >>>
+            >>> # Wait until an element is visible on the page
+            >>> wait = WebDriverWait(driver, 10)
+            >>> element = wait.until(EC.visibility_of_element_located((By.ID, "exampleId")))
+            >>> print(element.text)
+        """
+        screen = None
+        stacktrace = None
+    
+        end_time = time.monotonic() + self._timeout
+        while True:
+            try:
+                value = method(self._driver)
+                if value:
+                    return value
+            except self._ignored_exceptions as exc:
+                screen = getattr(exc, "screen", None)
+                stacktrace = getattr(exc, "stacktrace", None)
+            if time.monotonic() > end_time:
+                break
+            time.sleep(self._poll)
+>       raise TimeoutException(message, screen, stacktrace)
+E       selenium.common.exceptions.TimeoutException: Message:
+
+.venv/lib/python3.12/site-packages/selenium/webdriver/support/wait.py:121: TimeoutException
+
+The above exception was the direct cause of the following exception:
+
+driver = <selenium.webdriver.chrome.webdriver.WebDriver (session="a8c72d0b8940714ee53da0bd42857372")>
+
+    @pytest.mark.negative
+    def test_checkout_datos_incompletos(driver):
+        """Verifica el rechazo de datos obligatorios vacios."""
+    
+        LoginPage(driver).login_standard()
+    
+        inventory = InventoryPage(driver)
+    
+        inventory.add_first_product()
+>       inventory.open_cart()
+
+tests/test_checkout.py:98: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+pages/inventory.py:75: in open_cart
+    self.wait_url("/cart.html")
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <pages.inventory.InventoryPage object at 0x7631504eb050>, fragment = '/cart.html'
+
+    def wait_url(self, fragment):
+        try:
+            self.wait.until(
+                EC.url_contains(fragment)
+            )
+    
+            self.wait_document_ready()
+    
+            logger.info(
+                "Navegacion correcta: %s",
+                self.driver.current_url,
+            )
+    
+        except TimeoutException as error:
+            message = (
+                f"URL esperada: {fragment} | "
+                f"URL actual: {self.driver.current_url}"
+            )
+    
+            logger.error(message)
+    
+>           raise TimeoutException(message) from error
+E           selenium.common.exceptions.TimeoutException: Message: URL esperada: /cart.html | URL actual: https://www.saucedemo.com/inventory.html
+
+pages/base_page.py:98: TimeoutException
+2026-12-04 01:12:53,152 INFO root: Captura guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/FAIL/t_e_s_t_s___t_e_s_t___c_h_e_c_k_o_u_t___p_y_____t_e_s_t___c_h_e_c_k_o_u_t___d_a_t_o_s___i_n_c_o_m_p_l_e_t_o_s_call_20261204T041253_014662Z.png
+2026-12-04 01:15:16,857 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:15:18,327 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:15:18,429 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:15:18,429 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:15:18,492 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:15:19,540 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:15:19,597 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/cart.html
+2026-12-04 01:15:19,680 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_01_carrito.png
+2026-12-04 01:15:20,718 INFO pages.base_page: Click sobre ('id', 'checkout') | URL anterior: https://www.saucedemo.com/cart.html
+2026-12-04 01:15:20,773 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:15:20,994 INFO pages.checkout: Datos del comprador ingresados
+2026-12-04 01:15:21,060 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_02_datos.png
+2026-12-04 01:15:22,094 INFO pages.base_page: Click sobre ('id', 'continue') | URL anterior: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:15:22,163 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-step-two.html
+2026-12-04 01:15:22,241 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_03_resumen.png
+2026-12-04 01:15:23,261 INFO pages.base_page: Click sobre ('id', 'finish') | URL anterior: https://www.saucedemo.com/checkout-step-two.html
+2026-12-04 01:15:23,329 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-complete.html
+2026-12-04 01:15:23,329 INFO pages.checkout: Proceso de compra finalizado
+2026-12-04 01:15:23,425 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_04_compra_exitosa.png
+2026-12-04 01:15:23,425 INFO tests.test_checkout: Compra completa validada correctamente
+2026-12-04 01:15:23,514 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:15:23,994 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:15:25,461 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:15:25,540 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:15:25,540 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:15:25,616 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:15:26,658 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:15:26,731 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/cart.html
+2026-12-04 01:15:27,764 INFO pages.base_page: Click sobre ('id', 'checkout') | URL anterior: https://www.saucedemo.com/cart.html
+2026-12-04 01:15:27,808 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:15:27,892 INFO pages.checkout: Datos del comprador ingresados
+2026-12-04 01:15:28,941 INFO pages.base_page: Click sobre ('id', 'continue') | URL anterior: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:15:29,070 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_error_datos.png
+2026-12-04 01:15:29,070 INFO tests.test_checkout: Validacion negativa de checkout correcta
+2026-12-04 01:15:29,147 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:39,557 INFO tests.test_api_example: GET: recurso obtenido correctamente
+2026-12-04 01:16:39,708 INFO tests.test_api_example: GET: 100 recursos obtenidos
+2026-12-04 01:16:39,965 INFO tests.test_api_example: POST: recurso creado correctamente
+2026-12-04 01:16:40,505 INFO tests.test_api_example: PUT: recurso actualizado correctamente
+2026-12-04 01:16:40,778 INFO tests.test_api_example: PATCH: recurso modificado correctamente
+2026-12-04 01:16:41,037 INFO tests.test_api_example: DELETE: eliminacion simulada correctamente
+2026-12-04 01:16:41,156 INFO tests.test_api_example: GET negativo: HTTP 404 validado
+2026-12-04 01:16:41,378 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:41,914 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:41,986 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:41,986 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:16:42,045 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:16:42,079 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:42,131 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/cart.html
+2026-12-04 01:16:42,187 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_01_carrito.png
+2026-12-04 01:16:42,205 INFO pages.base_page: Click sobre ('id', 'checkout') | URL anterior: https://www.saucedemo.com/cart.html
+2026-12-04 01:16:42,258 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:16:42,475 INFO pages.checkout: Datos del comprador ingresados
+2026-12-04 01:16:42,522 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_02_datos.png
+2026-12-04 01:16:42,543 INFO pages.base_page: Click sobre ('id', 'continue') | URL anterior: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:16:42,601 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-step-two.html
+2026-12-04 01:16:42,695 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_03_resumen.png
+2026-12-04 01:16:42,716 INFO pages.base_page: Click sobre ('id', 'finish') | URL anterior: https://www.saucedemo.com/checkout-step-two.html
+2026-12-04 01:16:42,769 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-complete.html
+2026-12-04 01:16:42,769 INFO pages.checkout: Proceso de compra finalizado
+2026-12-04 01:16:42,859 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_04_compra_exitosa.png
+2026-12-04 01:16:42,859 INFO tests.test_checkout: Compra completa validada correctamente
+2026-12-04 01:16:42,943 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:43,186 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:43,772 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:43,868 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:43,869 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:16:43,931 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:16:43,953 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:44,002 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/cart.html
+2026-12-04 01:16:44,020 INFO pages.base_page: Click sobre ('id', 'checkout') | URL anterior: https://www.saucedemo.com/cart.html
+2026-12-04 01:16:44,070 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:16:44,166 INFO pages.checkout: Datos del comprador ingresados
+2026-12-04 01:16:44,184 INFO pages.base_page: Click sobre ('id', 'continue') | URL anterior: https://www.saucedemo.com/checkout-step-one.html
+2026-12-04 01:16:44,274 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/checkout_error_datos.png
+2026-12-04 01:16:44,274 INFO tests.test_checkout: Validacion negativa de checkout correcta
+2026-12-04 01:16:44,350 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:44,571 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:45,175 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:45,313 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/login_negativo_locked_out_user_locked_out.png
+2026-12-04 01:16:45,313 INFO tests.test_login_negative: Mensaje de error validado: Epic sadface: Sorry, this user has been locked out.
+2026-12-04 01:16:45,390 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:45,598 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:46,175 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:46,308 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/login_negativo_standard_user_do_not_match.png
+2026-12-04 01:16:46,308 INFO tests.test_login_negative: Mensaje de error validado: Epic sadface: Username and password do not match any user in this service
+2026-12-04 01:16:46,377 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:46,574 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:47,142 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:47,288 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/login_negativo_vacio_Username_is_required.png
+2026-12-04 01:16:47,288 INFO tests.test_login_negative: Mensaje de error validado: Epic sadface: Username is required
+2026-12-04 01:16:47,362 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:47,585 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:48,161 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:48,251 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:48,251 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:16:48,375 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 01:16:48,375 INFO tests.test_saucedemo: Inicio de sesion validado correctamente
+2026-12-04 01:16:48,443 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:48,646 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:49,205 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:49,304 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:49,304 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:16:49,393 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 01:16:49,470 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 01:16:49,540 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:49,740 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:50,359 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:50,447 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:50,447 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:16:50,528 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:16:50,623 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 01:16:50,641 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:50,681 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/cart.html
+2026-12-04 01:16:50,776 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 01:16:50,776 INFO tests.test_saucedemo: Producto verificado en carrito: Sauce Labs Backpack
+2026-12-04 01:16:50,846 INFO tests.conftest: Navegador cerrado: chrome
+2026-12-04 01:16:51,036 INFO tests.conftest: Navegador iniciado: chrome
+2026-12-04 01:16:51,622 INFO pages.base_page: Click sobre ('id', 'login-button') | URL anterior: https://www.saucedemo.com/
+2026-12-04 01:16:51,700 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:51,700 INFO pages.login: Inicio de sesion correcto
+2026-12-04 01:16:51,773 INFO pages.inventory: Producto agregado: Sauce Labs Backpack
+2026-12-04 01:16:51,801 INFO pages.base_page: Click sobre ('css selector', '.shopping_cart_link') | URL anterior: https://www.saucedemo.com/inventory.html
+2026-12-04 01:16:51,859 INFO pages.base_page: Navegacion correcta: https://www.saucedemo.com/cart.html
+2026-12-04 01:16:51,900 INFO pages.cart: Producto eliminado del carrito
+2026-12-04 01:16:51,957 INFO tests.conftest: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_carrito_vacio.png
+2026-12-04 01:16:51,957 INFO tests.test_saucedemo: Producto eliminado correctamente
+2026-12-04 01:16:52,030 INFO tests.conftest: Navegador cerrado: chrome

@@ -1,91 +1,119 @@
-# Entrega: Automation Testing con Selenium y Pytest
+# QA Automation Testing Framework
+
+Proyecto final de Automation Testing — Miguel Cabrera
+
+Framework de pruebas automatizadas de interfaz web y API, desarrollado a partir de la preentrega realizada con anterioridad para la ampliación del código, la depuración y la documentación.
+
+## Objetivo y alcance
+
+Automatizar flujos funcionales y negativos de SauceDemo y validar respuestas HTTP y JSON de JSONPlaceholder mediante una arquitectura mantenible basada en Page Object Model (POM).
+
+- UI: https://www.saucedemo.com/
+- API: https://jsonplaceholder.typicode.com/
+
 ## Tecnologías
-- Python 3.10+
-- Selenium WebDriver 4
-- Pytest
-- pytest-html (reporte HTML)
-- Git y GitHub
-- Google Chrome/Chromium o Firefox
+
+Python, Pytest, Selenium WebDriver, Requests, pytest-html, Git, GitHub y GitHub Actions. Entorno de ejecución final: Linux, Python 3.12.3, Pytest 9.2.0, pytest-html 4.2.0 y Chrome.
 
 ## Estructura
+
 ```text
-tests/                 # Tests y fixtures de Pytest
-utils/                 # Funciones auxiliares reutilizables
-reports/screenshots/   # Capturas automáticas cuando falla una prueba
-reports/logs/          # Logs de ejecución
+pages/                 # Page Objects: base, login, inventario, carrito y checkout
+tests/                 # Pruebas UI y API; fixtures y captura de evidencias
+data/                  # Datos CSV y JSON
+utils/                 # Esperas explícitas y utilidades Selenium
+docs/                  # Documentación técnica
+reports/               # Resultados locales generados durante la ejecución
+evidencias/            # Resultados conservados para revisión
+.github/workflows/     # Configuración de integración continua
+pytest.ini             # Configuración de Pytest
 requirements.txt       # Dependencias
-pytest.ini             # Configuración
-README.md              # Instrucciones
 ```
 
-## Instalación (Linux)
+## Instalación en Linux
+
+Se requiere Python 3, soporte de entornos virtuales, Chrome o Firefox y conectividad a Internet. Selenium Manager puede gestionar los drivers automáticamente.
+
 ```bash
-sudo apt update
-sudo apt install -y python3 python3-venv python3-pip git
-cd pre-entrega-automation-testing-miguel-cabrera
+git clone https://github.com/devtoreto/proyecto-final-automation-testing-miguel-cabrera.git
+cd proyecto-final-automation-testing-miguel-cabrera
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-## Instalación (Windows CMD y PowerShell)
-1. Instalar **Python 3.10 o superior** desde https://www.python.org/downloads/windows/ y habilitar **Add Python to PATH** durante la instalación. Instalar Git y Chrome o Firefox.
-2. Abrir PowerShell o CMD dentro de la carpeta del proyecto.
-
-**PowerShell:**
-```powershell
-py -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-```
-Si PowerShell bloquea la activación, usar CMD (sin modificar las políticas de seguridad), o ejecutar directamente `.\.venv\Scripts\python.exe -m pytest ...`.
-
-**CMD:**
-```bat
-py -m venv .venv
-.venv\Scripts\activate.bat
-python -m pip install -r requirements.txt
+python -m pip check
 ```
 
-## Ejecutar pruebas
-Desde la **raíz del proyecto**:
+## Ejecución
+
 ```bash
-python -m pytest tests/test_saucedemo.py -v -s --html=reports/reporte.html --self-contained-html
+python -m pytest --collect-only -q
+python -m pytest -v --html=reports/reporte-final.html --self-contained-html --junitxml=reports/resultados.xml
 ```
-Modo con navegador visible:
+
+Navegador visible:
+
 ```bash
-python -m pytest tests/test_saucedemo.py -v -s --headed --step-delay=2 --html=reports/reporte.html --self-contained-html
+python -m pytest -v --headed --step-delay=1
 ```
-Con Firefox:
+
+Pruebas API únicamente:
+
 ```bash
-python -m pytest tests/test_saucedemo.py -v --browser=firefox --headed --step-delay=2 --html=reports/reporte.html --self-contained-html
-```
-## Casos automatizados
-1. **Login exitoso:** ingresa `standard_user` / `secret_sauce`, espera redirección a `/inventory.html`, valida `Swag Labs` y `Products`. Captura OK del inventario.
-2. **Catálogo:** valida encabezado, al menos un producto, menú, selector de orden y muestra nombre/precio del primero. Captura OK del Catálogo.
-3. **Carrito:** agrega el primer producto, valida badge `1`, abre el carrito y confirma que el mismo producto aparece y toma una captura.
-
-Cada test abre su propio navegador. Las capturas OK se guardan **después de las validaciones** y las capturas FAIL se toman automáticamente al detectar un fallo cuando el navegador está disponible.
-
-## Evidencias
-```text
-reports/
-├── reporte.html
-├── screenshots/
-│   ├── OK/
-│   │   ├── test_login_exitoso.png
-│   │   ├── test_catalogo_productos.png
-│   │   ├── carrito_01_producto_agregado.png
-│   │   └── carrito_02_producto_verificado.png
-│   └── FAIL/
-└── logs/
-    └── execution.log
+python -m pytest tests/test_api_example.py -v
 ```
 
-## Observaciones
-El proyecto requiere conexión a Internet para acceder a SauceDemo. Y tener instalado Firefox, Google Chrome.
-Las capturas se guardan como archivos PNG independientes; el reporte HTML muestra los resultados de Pytest. Las evidencias anteriores con el mismo nombre se reemplazan en cada ejecución. El reporte se genera solo al ejecutar las pruebas.
-- Selenium Manager gestiona automáticamente el driver compatible, normalmente con conexión a Internet la primera vez.
-- Las credenciales son las públicas del sitio de demostración.
+Pruebas UI únicamente:
+
+```bash
+python -m pytest tests/test_checkout.py tests/test_login_negative.py tests/test_saucedemo.py -v
+```
+
+Firefox (requiere navegador instalado):
+
+```bash
+python -m pytest -v --browser=firefox
+```
+
+## Arquitectura y datos
+
+Las pruebas contienen las aserciones; los Page Objects encapsulan las interacciones con Selenium. BasePage centraliza esperas, clics, escritura y navegación. Cada prueba UI crea una instancia independiente del navegador mediante una fixture y la cierra al finalizar. Los datos de login se parametrizan mediante `data/login.csv`; los datos de API y checkout se leen desde `data/post.json` y `data/checkout.json`.
+
+Las credenciales de SauceDemo son públicas y de demostración. La configuración del navegador temporal evita interrupciones del gestor de contraseñas durante las pruebas; no debe reutilizarse para navegación personal.
+
+## Resultados de ejecución local — 04/12/2026
+
+| Categoría | Ejecutadas | Aprobadas | Fallidas |
+|---|---:|---:|---:|
+| UI | 9 | 9 | 0 |
+| API | 7 | 7 | 0 |
+| Total | 16 | 16 | 0 |
+
+Duración total: **12,79 segundos**. Tasa de aprobación: **100 %**. La ejecución previa registró dos fallos de navegación durante checkout; tras ajustar la configuración de Chrome, ambas pruebas aprobaron y posteriormente la suite completa también aprobó.
+
+## Reportes y evidencias
+
+- [Reporte HTML final](evidencias/final-20261204-011710/reporte-final.html): descargar y abrir localmente en un navegador para visualizar el reporte interactivo.
+- [Resultados XML](evidencias/final-20261204-011710/resultados.xml): resultados compatibles con herramientas de CI.
+- [Log de ejecución](evidencias/final-20261204-011710/logs/execution.log): pasos y diagnósticos; puede incluir ejecuciones anteriores.
+- [Capturas exitosas](evidencias/final-20261204-011710/screenshots/OK/): evidencias visuales de los flujos.
+- [Capturas de fallos anteriores](evidencias/diagnostico-fallos/): evidencias de diagnóstico, separadas de los resultados finales.
+
+El reporte HTML muestra el estado y duración de cada prueba. PASSED indica que se cumplieron las aserciones; FAILED indica una aserción fallida o una excepción durante la prueba; ERROR indica un problema de preparación o finalización; SKIPPED indica una prueba omitida. El hook de Pytest guarda capturas de fallos UI con identificador y fecha/hora y las incorpora al reporte cuando el navegador está disponible.
+
+## Integración continua
+
+El workflow de GitHub Actions está configurado para ejecutar la suite y almacenar los reportes como artefactos. Consultar la pestaña Actions del repositorio para comprobar el resultado de cada ejecución. La ejecución remota todavía no está confirmada en este informe.
+
+## Limitaciones y mejoras futuras
+
+JSONPlaceholder simula POST, PUT, PATCH y DELETE: las operaciones no persisten cambios reales. La disponibilidad de los sitios externos y de los navegadores puede afectar las ejecuciones. La prueba local final se realizó con Chrome; la ejecución completa en Firefox queda como verificación futura. Se puede ampliar la cobertura con ordenamiento, múltiples productos, pruebas adicionales de API y ejecución multinavegador.
+
+## Documentación complementaria
+
+- [Plan y casos de prueba](docs/PLAN_Y_CASOS.md)
+- [Matriz de trazabilidad](docs/MATRIZ_TRAZABILIDAD.md)
+- [Resultados y diagnóstico](docs/RESULTADOS.md)
+
+## Repositorio
+
+https://github.com/devtoreto/proyecto-final-automation-testing-miguel-cabrera
