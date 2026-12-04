@@ -1,4 +1,4 @@
-# Pre-entrega: Automation Testing con Selenium y Pytest
+# Entrega: Automation Testing con Selenium y Pytest
 ## Tecnologías
 - Python 3.10+
 - Selenium WebDriver 4
@@ -89,3 +89,14 @@ El proyecto requiere conexión a Internet para acceder a SauceDemo. Y tener inst
 Las capturas se guardan como archivos PNG independientes; el reporte HTML muestra los resultados de Pytest. Las evidencias anteriores con el mismo nombre se reemplazan en cada ejecución. El reporte se genera solo al ejecutar las pruebas.
 - Selenium Manager gestiona automáticamente el driver compatible, normalmente con conexión a Internet la primera vez.
 - Las credenciales son las públicas del sitio de demostración.
+
+## Extensión de práctica para la entrega final
+
+Se conserva la preentrega original y su historial. Los ejemplos añadidos (POM de login, CSV, GET, capturas HTML y CI); Consulte `docs/PLAN_FINAL.md` para los pendientes.
+
+```bash
+bash scripts/setup.sh
+bash scripts/test.sh
+```
+
+Requiere Chrome o Firefox e Internet. El reporte HTML indica estados y duración; las capturas de fallos se adjuntan cuando el navegador está disponible. Las pruebas no han sido ejecutadas en el entorno de preparación.

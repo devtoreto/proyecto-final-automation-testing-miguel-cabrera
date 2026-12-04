@@ -1,4 +1,6 @@
 import logging
+from datetime import datetime, timezone
+from pytest_html import extras
 import re
 from pathlib import Path
 import pytest
@@ -61,9 +63,11 @@ def pytest_runtest_makereport(item, call):
         driver = getattr(item, "_driver", None)
         if driver is not None:
             name = "_".join(c if c.isalnum() or c in "-_" else "_" for c in item.nodeid)
-            path = FAIL / f"{name}_{report.when}.png"
+            path = FAIL / f"{name}_{report.when}_{datetime.now(timezone.utc):%Y%m%dT%H%M%S_%fZ}.png"
             try:
-                driver.save_screenshot(str(path))
+                if not driver.save_screenshot(str(path)):
+                    raise RuntimeError("No se guardó la captura")
+                report.extras = [*getattr(report, "extras", []), extras.png(driver.get_screenshot_as_base64())]
                 logging.info("Captura guardada: %s", path)
             except Exception:
                 logging.exception("No fue posible guardar la captura")
