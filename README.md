@@ -1,4 +1,4 @@
-# Pre-entrega: Automation Testing con Selenium y Pytest
+# Entrega: Automation Testing con Selenium y Pytest
 ## Tecnologías
 - Python 3.10+
 - Selenium WebDriver 4
