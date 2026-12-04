@@ -1,0 +1,10 @@
+tests/test_api_example.py::test_obtener_post
+tests/test_api_example.py::test_crear_post
+tests/test_login_negative.py::test_login_rechazado[locked]
+tests/test_login_negative.py::test_login_rechazado[wrong-password]
+tests/test_login_negative.py::test_login_rechazado[empty-user]
+tests/test_saucedemo.py::test_login_exitoso
+tests/test_saucedemo.py::test_catalogo_productos
+tests/test_saucedemo.py::test_agregar_producto_carrito
+
+8 tests collected in 0.14s
