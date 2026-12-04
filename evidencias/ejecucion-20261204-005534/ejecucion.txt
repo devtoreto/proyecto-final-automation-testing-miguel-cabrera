@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/.venv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.12.3', 'Platform': 'Linux-7.0.0-43-generic-x86_64-with-glibc2.39', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'metadata': '3.1.1', 'html': '4.2.0'}}
+rootdir: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera
+configfile: pytest.ini
+testpaths: tests
+plugins: metadata-3.1.1, html-4.2.0
+collecting ... collected 8 items
+
+tests/test_api_example.py::test_obtener_post PASSED                      [ 12%]
+tests/test_api_example.py::test_crear_post PASSED                        [ 25%]
+tests/test_login_negative.py::test_login_rechazado[locked] PASSED        [ 37%]
+tests/test_login_negative.py::test_login_rechazado[wrong-password] PASSED [ 50%]
+tests/test_login_negative.py::test_login_rechazado[empty-user] PASSED    [ 62%]
+tests/test_saucedemo.py::test_login_exitoso 
+-------------------------------- live log call ---------------------------------
+INFO     utils.saucedemo_helpers:saucedemo_helpers.py:40 Login realizado; URL: https://www.saucedemo.com/inventory.html
+INFO     root:conftest.py:83 Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+PASSED                                                                   [ 75%]
+tests/test_saucedemo.py::test_catalogo_productos 
+-------------------------------- live log call ---------------------------------
+INFO     utils.saucedemo_helpers:saucedemo_helpers.py:40 Login realizado; URL: https://www.saucedemo.com/inventory.html
+INFO     tests.test_saucedemo:test_saucedemo.py:32 Primer producto: Sauce Labs Backpack | Precio: $29.99
+INFO     root:conftest.py:83 Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+PASSED                                                                   [ 87%]
+tests/test_saucedemo.py::test_agregar_producto_carrito 
+-------------------------------- live log call ---------------------------------
+INFO     utils.saucedemo_helpers:saucedemo_helpers.py:40 Login realizado; URL: https://www.saucedemo.com/inventory.html
+INFO     root:conftest.py:83 Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+INFO     root:conftest.py:83 Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+INFO     tests.test_saucedemo:test_saucedemo.py:54 Producto agregado y verificado en carrito: Sauce Labs Backpack
+PASSED                                                                   [100%]
+
+- generated xml file: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/evidencias/ejecucion-20261204-005534/resultados.xml -
+- Generated html report: file:///home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/evidencias/ejecucion-20261204-005534/reporte-final.html -
+============================== 8 passed in 6.63s ===============================

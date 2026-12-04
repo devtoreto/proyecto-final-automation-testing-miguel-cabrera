@@ -1,0 +1,36 @@
+2026-12-04 00:17:44,933 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:17:45,252 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:17:46,178 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:17:46,261 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:17:46,349 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:17:47,216 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:17:47,379 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:17:47,525 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:17:47,526 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 00:18:04,486 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:18:06,635 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:18:11,765 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:18:13,901 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:18:13,970 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:18:19,040 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:18:23,275 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:18:25,443 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:18:27,443 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 00:46:23,927 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:46:24,057 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:46:24,892 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:46:24,966 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:46:25,047 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:46:25,885 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:46:26,609 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:46:26,715 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:46:26,715 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
+2026-12-04 00:55:40,062 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:55:40,181 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_login_exitoso.png
+2026-12-04 00:55:41,072 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:55:41,167 INFO tests.test_saucedemo: Primer producto: Sauce Labs Backpack | Precio: $29.99
+2026-12-04 00:55:41,255 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/test_catalogo_productos.png
+2026-12-04 00:55:42,149 INFO utils.saucedemo_helpers: Login realizado; URL: https://www.saucedemo.com/inventory.html
+2026-12-04 00:55:42,339 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_01_producto_agregado.png
+2026-12-04 00:55:42,462 INFO root: Evidencia OK guardada: /home/mc/Escritorio/dev/proyecto-final-automation-testing-miguel-cabrera/reports/screenshots/OK/carrito_02_producto_verificado.png
+2026-12-04 00:55:42,462 INFO tests.test_saucedemo: Producto agregado y verificado en carrito: Sauce Labs Backpack
