@@ -34,3 +34,4 @@ __pycache__/
 # Evidencias de entrega final
 !/evidencias/
 !/evidencias/**
+/preparar_entrega.sh
